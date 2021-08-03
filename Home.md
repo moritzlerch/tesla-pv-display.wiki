@@ -1,0 +1,15 @@
+# Welcome to the pv_display wiki! Great to see you here! ;-)
+
+If you stumble across any bugs, feel free to leave an issue or even better - a pull request. 🙂 
+
+Unless noted otherwise, all information applies to the [latest release](https://github.com/MoritzLerch/pv_display/releases).
+
+### Quick start guide:
+**Example hardware requirements:**
+* ESP8266 (D1 Mini)
+* I²C-LCD-Display with 4x20 characters (HD44780 2004 with I²C Backpack)
+* 4 Breadboard jumper wires
+
+1. Electronics
+2. Changing config files, compiling and flashing
+3. Constantly watch the power flows and charge status. And of course don't get mad about you solar system.
