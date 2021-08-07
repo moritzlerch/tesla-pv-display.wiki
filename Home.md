@@ -10,6 +10,11 @@ Unless noted otherwise, all information applies to the [latest release](https://
 * I²C-LCD-Display with 4x20 characters (HD44780 2004 with I²C Backpack)
 * 4 Breadboard jumper wires
 
-1. Electronics
-2. Changing config files, compiling and flashing
-3. Constantly watch the power flows and charge status. And of course don't get mad about you solar system.
+**1. Electronics**
+
+
+**2. Changing config files, compiling and flashing**
+* Please check out [this wiki-page](/Compiling-code-for-the-PV-Display) for installation instructions!
+
+
+**3. Be happy and stare at your display to watch the power flows. And of course don't get mad about you solar system.**
