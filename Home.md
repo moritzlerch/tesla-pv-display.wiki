@@ -16,6 +16,16 @@ Unless noted otherwise, all information applies to the [latest release](https://
 
 [Description]
 
+Pins to be connected:
+| I²C Backpack | D1 Mini      | other ESP8266 |
+| ------------ | ------------ | ------------- |
+| GND          | "G" or "GND" |               |
+| VCC          | 5V           |               |
+| SDA          | D2           | GPIO4 (SDA)   |
+| SCL          | D1           | GPIO5 (SCL)   |
+
+
+
 ***
 
 **2. Changing config files, compiling and flashing:**
