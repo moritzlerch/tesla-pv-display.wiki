@@ -13,10 +13,16 @@ Unless noted otherwise, all information applies to the [latest release](https://
 ### 1. Electronics
 
 
+***
+
 ### 2. Changing config files, compiling and flashing
 * Please check out [this wiki-page](https://github.com/MoritzLerch/pv_display/wiki/Compiling-code-for-the-PV-Display) for installation instructions!
 
+***
+
 ### 3. Are you wondering what the display is showing?
 * For more information about different screens [this wiki-page](https://github.com/MoritzLerch/pv_display/wiki/Different-screens) will help.
+
+***
 
 ### 4. Be happy and stare at your display to watch the power flows. And of course don't get mad about you solar system.
