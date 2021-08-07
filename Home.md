@@ -14,7 +14,7 @@ Unless noted otherwise, all information applies to the [latest release](https://
 
 
 **2. Changing config files, compiling and flashing**
-* Please check out [this wiki-page](/Compiling-code-for-the-PV-Display) for installation instructions!
+* Please check out [this wiki-page](https://github.com/MoritzLerch/pv_display/wiki/Compiling-code-for-the-PV-Display) for installation instructions!
 
 
 **3. Be happy and stare at your display to watch the power flows. And of course don't get mad about you solar system.**
