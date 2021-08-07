@@ -7,7 +7,7 @@ Instead, installing Visual Studio Code and its PlatformIO (PIO) extension is eas
 
 ### Installation guide (PlatformIO)
 1. Downlaod this repository. Go to the [main page](https://github.com/MoritzLerch/pv_display) of the repository. Click on the green "Download Code" button in the main section where all the files are listed. Then go to "Download ZIP" and download the repo. Make sure to unzip it. (Alternatively you can use git, if you are familiar with it: `git clone https://github.com/MoritzLerch/pv_display.git`)
-2. Download and install (Visual Studio Code)[https://code.visualstudio.com/] by Microsoft.
+2. Download and install [Visual Studio Code](https://code.visualstudio.com/) by Microsoft.
 3. Open VS Code and go to the Extensions manager (the icon with the stacked blocks in the left bar).
 4. Search for `platformio ide` and install the PlatformIO extension.
 5. Go to `File -> Open Folder` and open the root pv_display folder (the one that contains `platformio.ini`, _NOT_ the `src` folder).
