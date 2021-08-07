@@ -16,10 +16,10 @@ Instead, installing Visual Studio Code and its PlatformIO (PIO) extension is eas
 ### Modifying the config files
 1. In VS Code, fold out the folder `include`.
 2. Rename the two files `example-config.h` to `config.h` _AND_ `example-secrets.h` to `secrets.h`.
-3. Open `config.h`. In between the two quotation marks behind POWERWALL_IP_CONFIG add the IP-Address of your Powerwall. (Look for it in your router or use some more advanced tool). The line should now look something like this: `#define POWERWALL_IP_CONFIG "192.168.1.9"`
+3. Open `config.h`. In between the two quotation marks behind `POWERWALL_IP_CONFIG` add the IP-Address of your Powerwall. (Look for it in your router or use some more advanced tool). The line should now look something like this: `#define POWERWALL_IP_CONFIG "192.168.1.9"`
 4. Save the file.
 5. Open `secrets.h`. Go to step 6 ;-)
-6. Behind `WIFI_SSID_SECRETS` add your WiFi SSID (network name) between the two quotation marks. Then add your wifi password in the quotation marks behind `WIFI_PASSWORD_SECRETS`. (Note: The clients in the wireless network have to communicate to the Powerwall to make the display work.)
+6. Behind `WIFI_SSID_SECRETS` add your WiFi SSID (network name) between the two quotation marks. Then add your wifi password in the quotation marks behind `WIFI_PASSWORD_SECRETS`. (Note: The clients in the wireless network have to be able to communicate to the Powerwall to make the display work.)
 7. Between the following quotation marks add your Tesla credentials as usual (`TESLA_EMAIL` --> email; `TESLA_PASSWORD` --> password). These are the same credentials you log in with on the Powerwalls WebUI (`http://IP-POWERWALL`).
 8. Save the file.
 9. You're done configuring the config files. Get yourself a drink, it's getting a little bit more nerve-wracking now.
