@@ -32,4 +32,4 @@ Instead, installing Visual Studio Code and its PlatformIO (PIO) extension is eas
 2. Watch PlatformIO do it's thing.
 3. After the compilation your screen should light up and display something. (If it does not, try turning the little potentiometer on the back of the I²C board.)
 
-Success! 
+Success! You can now return to the [quick-start guide](https://github.com/MoritzLerch/pv_display/wiki#quick-start-guide).
