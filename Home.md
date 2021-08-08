@@ -15,7 +15,7 @@ Unless noted otherwise, all information applies to the [latest release](https://
 
 **1. Electronics:**
 
-Doing the electronics is very easy here, because we're using the I²C Backpack on the Display. In case the I²C board is not already presoldered to the actual display, solder it! Same goes for the Pin headers. Then you just have to connect everything with the dupont cables like shown in this table:
+The electronics are very simple here as we use the I²C backpack on the display. If the I²C board has not yet been pre-soldered to the actual display, solder it! The same applies to the pin headers on the D1 Mini. Then all you have to do is connect everything with the Dupont cables as shown in this table:
 
 **Pins to be connected:**
 | I²C Backpack | D1 Mini      | other ESP8266 |
