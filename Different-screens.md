@@ -1,17 +1,17 @@
 # This wiki-page shows and explains different screens.
 
 ### Listed screens:
-- [main information screen](#main-information-screen)
+- [Main information screen](#main-information-screen)
     - API request indicator 
-- [welcome screen](#welcome-screen)
-- [connecting wifi screen](#connecting-wifi-screen)
-    - connecting
-    - wifi connection success
-    - wifi connection failed
-- [wifi client details screen](#wifi-client-details-screen)
+- [Welcome screen](#welcome-screen)
+- [Connecting wifi screen](#connecting-wifi-screen)
+    - Connecting
+    - WiFi connection success
+    - WiFi connection failed
+- [WiFi client details screen](#wifi-client-details-screen)
 
 
-## Main Information Screen
+## Main information screen
 <img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_informationScreen.svg" height=100px alt="screen-information">
 <br><br>
 
@@ -34,14 +34,14 @@ What you can see:
 
 <br>
 
-## Welcome Screen
+## Welcome screen
 <img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_welcomeScreen.svg" height=100px alt="screen-information">
 
 This screen is displayed right after you supply power to the ESP8266. To make you happy, it shows you a great welcome message. 👾
 
 <br>
 
-## Connecting WiFi Screen
+## Connecting wifi screen
 
 ### Connecting:
 
@@ -70,7 +70,7 @@ Please follow what the device tells you to do. Please reboot the device by disco
 
 <br>
 
-## WiFi Client Details Screen
+## WiFi client details screen
 
 <img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_wifiClientDetailsScreen.svg" height=100px alt="screen-information">
 
