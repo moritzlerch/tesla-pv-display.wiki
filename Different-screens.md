@@ -35,9 +35,9 @@ What you can see:
 <br>
 
 ## Welcome screen
-<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_welcomeScreen.svg" height=100px alt="screen-information">
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_welcomeScreen.svg" height=100px alt="screen-welcome">
 
-This screen is displayed right after you supply power to the ESP8266. To make you happy, it shows you a great welcome message. 👾
+This screen is displayed right after you supply power to the ESP8266. To make you happy, it shows you the great welcome message "Monitor Power". 👾
 
 <br>
 
@@ -45,14 +45,14 @@ This screen is displayed right after you supply power to the ESP8266. To make yo
 
 ### Connecting:
 
-<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_connectingWifiScreen.svg" height=100px alt="screen-information">
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_connectingWifiScreen.svg" height=100px alt="screen-wifi-connecting">
 
 This screen is shown while the ESP is trying to connect to your WiFi network.
 <br>
 
 ### WiFi connection success:
 
-<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_wifiConnectionSuccessScreen.svg" height=100px alt="screen-information">
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_wifiConnectionSuccessScreen.svg" height=100px alt="screen-wifi-success">
 
 After the "Connecting" screen this will be shown if your provided credentials were correct and the device successfully connected to WiFi.
 
@@ -61,10 +61,10 @@ After the "Connecting" screen this will be shown if your provided credentials we
 This would be the second option you would be prompted with. The device could not connect to your WiFi network after trying to connect repeatedly for about 30 seconds.
 
 **Part 1:**<br>
-<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_wifiConnectionFailedScreen_p1.svg" height=100px alt="screen-information">
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_wifiConnectionFailedScreen_p1.svg" height=100px alt="screen-wifi-failed-1">
 
 **Part 2:**<br>
-<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_wifiConnectionFailedScreen_p2.svg" height=100px alt="screen-information">
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_wifiConnectionFailedScreen_p2.svg" height=100px alt="screen-wifi-failed-2">
 
 Please follow what the device tells you to do. Please reboot the device by disconnecting and reconnecting the USB connection (or other 5V power source). Check the configured WiFi credentials, make sure that that WiFi is currently turned on and the WiFi network is reachable.
 
@@ -72,6 +72,6 @@ Please follow what the device tells you to do. Please reboot the device by disco
 
 ## WiFi client details screen
 
-<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_wifiClientDetailsScreen.svg" height=100px alt="screen-information">
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_wifiClientDetailsScreen.svg" height=100px alt="screen-wifi-client-details">
 
 If the connection could be established successfully, you will see this screen. Here you can see the hostname (device name in your router) and the IP address the ESP got via DHCP from your router.
