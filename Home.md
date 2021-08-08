@@ -8,22 +8,26 @@ Unless noted otherwise, all information applies to the [latest release](https://
 **Example hardware requirements:**
 * ESP8266 (D1 Mini)
 * I²C-LCD-Display with 4x20 characters (HD44780 2004 with I²C Backpack)
-* 4 Breadboard jumper wires
+* 4 Breadboard jumper wires (Dupont, Female-Female)
+* a soldering iron (if I²C backpack or pin headers on the D1 Mini are not soldered, you can get both presoldered!)
 
 ***
 
 **1. Electronics:**
 
-[Description]
+Doing the electronics is very easy here, because we're using the I²C Backpack on the Display. In case the I²C board is not already presoldered to the actual display, solder it! Same goes for the Pin headers. Then you just have to connect everything with the dupont cables like shown in this table:
 
-Pins to be connected:
+**Pins to be connected:**
 | I²C Backpack | D1 Mini      | other ESP8266 |
 | ------------ | ------------ | ------------- |
 | GND          | "G" or "GND" |               |
 | VCC          | 5V           |               |
 | SDA          | D2           | GPIO4 (SDA)   |
 | SCL          | D1           | GPIO5 (SCL)   |
+<br>
+Result should then look something like this:<br><br>
 
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/pictures/electronics01.jpg" width=40% alt="image-electronics"><span style="padding-right:5%"> <img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/pictures/electronics02.jpg" width=40% alt="image-electronics">
 
 
 ***
