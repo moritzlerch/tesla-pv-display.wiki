@@ -20,8 +20,6 @@ What you can see:
 - The four power flow values in the lower two rows. There are grid, home, solar and battery. This shows how much energy is flowing currently. Some values might be negative, but you might be supplying or obtaining power from/to the grid. The same goes for battery power. The code is requesting the raw values from the Powerwall API and doesn't do any correction (e.g. you might have -30W solar power in the night). If some power flow is greater than ±10kW there will be unit conversion from W to kW.
 - An API request indicator is displayed in the upper right corner. More information in the [next section](#api-request-indicator).
 
-<br><br>
-
 ### API request indicator:
 | Indicator appearance | Explanation |
 |---|---|
