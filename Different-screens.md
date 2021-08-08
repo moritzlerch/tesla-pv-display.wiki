@@ -62,3 +62,7 @@ Part 2:<br>
 <br>
 
 ## WiFi Client Details Screen
+
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_wifiClientDetailsScreen.svg" height=100px alt="screen-information">
+
+[Description]
