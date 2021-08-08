@@ -27,7 +27,7 @@ Doing the electronics is very easy here, because we're using the I²C Backpack o
 <br>
 Result should then look something like this:<br><br>
 
-<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/pictures/electronics01.jpg" width=40% alt="image-electronics"><div style="padding-right:5%"></div><img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/pictures/electronics02.jpg" width=40% alt="image-electronics">
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/pictures/electronics01.jpg" width=40% alt="image-electronics"><span style="padding-right:5%"> </span><img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/pictures/electronics02.jpg" width=40% alt="image-electronics">
 
 
 ***
