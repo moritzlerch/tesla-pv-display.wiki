@@ -26,7 +26,7 @@ Instead, installing Visual Studio Code and its PlatformIO (PIO) extension is eas
 
 
 ### Compilation guide (PlatformIO)
-1. In the blue bottom bar, hit the checkmark to compile the project or the arrow pointing right to compile and upload! Good Luck!
+1. In the blue bottom bar, hit the checkmark to compile the project or the arrow pointing right to compile and upload (make sure to connect the ESP8266 to USB first)! Good Luck!
 2. Watch PlatformIO do it's thing.
 3. After the compilation your screen should light up and display something. (If it does not, try turning the little potentiometer on the back of the I²C board.)
 
