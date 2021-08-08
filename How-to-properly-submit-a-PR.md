@@ -1,15 +1,6 @@
 Welcome! 👾 If you want to make a suggestion that something should be changed and want to do some coding work, I would recommend following the steps provided here. 
 
-How to PR
-
-1. Fork this repo
-2. Clone it `git clone https://github.com/<username>/pv_display`
-3. Commit what you need
-
-When you're done programming:
-4. Create Pull Request
-5. Wait for someone to merge
-So here is a short guide how to make changes and create a pull request.
+**So here is a short guide how to make changes and create a pull request.**
 
 * Fork the pv_display repository in Github (by clicking the "Fork" button in the upper-right corner of the repositorys' GitHub page).
 * Clone your repository locally via `git clone https://github.com/<github_user>/pv_display.git` (replacing `<github_user>` with your GitHub Username) and work on your local copy.
