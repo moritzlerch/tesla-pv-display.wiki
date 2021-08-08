@@ -32,11 +32,14 @@ What you can see:
 | <div align="center"><img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/0201_customChar_requestState_gettingPowerFlows.svg" height=40px alt="api-rq-indic-get-pwr-fl"></div> | Currently getting the four power flows |
 | <div align="center"><img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/0201_customChar_requestState_connectionIssue.svg" height=40px alt="api-rq-indic-conn-issue"></div> | Could not connect to WiFi! |
 
+<br>
 
 ## Welcome Screen
 <img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_welcomeScreen.svg" height=100px alt="screen-information">
 
 This screen is displayed right after you supply power to the ESP8266. To make you happy, it shows you a great welcome message. 👾
+
+<br>
 
 ## Connecting WiFi Screen
 
