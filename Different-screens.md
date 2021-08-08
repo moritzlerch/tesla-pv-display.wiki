@@ -12,8 +12,12 @@
 
 
 ## Main Information Screen
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_informationScreen.svg" height=100px alt="screen-information">
 
-**API request indicator:**
+[Description]
+<br><br>
+
+### API request indicator:
 | Indicator appearance | Explanation |
 |---|---|
 | <div align="center"><img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/0201_customChar_requestState_gettingAuthToken.svg" height=40px alt="api-rq-indic-get-auth"></div> | Currently requesting new auth token |
@@ -23,9 +27,38 @@
 
 
 ## Welcome Screen
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_welcomeScreen.svg" height=100px alt="screen-information">
 
+This screen is displayed right after you supply power to the ESP8266. To make you happy, it shows you a great welcome message. 👾
 
 ## Connecting WiFi Screen
 
+### Connecting:
+
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_connectingWifiScreen.svg" height=100px alt="screen-information">
+
+[Description]
+
+<br>
+
+### WiFi connection success:
+
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_wifiConnectionSuccessScreen.svg" height=100px alt="screen-information">
+
+[Description]
+
+<br>
+
+### WiFi connection failed:
+
+Part 1:<br>
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_wifiConnectionFailedScreen_p1.svg" height=100px alt="screen-information">
+
+Part 2:<br>
+<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/screens/2004_wifiConnectionFailedScreen_p2.svg" height=100px alt="screen-information">
+
+[Description]
+
+<br>
 
 ## WiFi Client Details Screen
