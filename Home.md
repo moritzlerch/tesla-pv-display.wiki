@@ -24,8 +24,10 @@ Doing the electronics is very easy here, because we're using the I²C Backpack o
 | VCC          | 5V           |               |
 | SDA          | D2           | GPIO4 (SDA)   |
 | SCL          | D1           | GPIO5 (SCL)   |
+
 <br>
-Result should then look something like this:<br><br>
+
+**Result should then look something like this:**<br><br>
 
 <img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/pictures/electronics01.jpg" width=40% alt="image-electronics">&nbsp;&nbsp;&nbsp;<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/pictures/electronics02.jpg" width=40% alt="image-electronics">
 
