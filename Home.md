@@ -27,7 +27,7 @@ The electronics are very simple here as we use the I²C backpack on the display.
 
 <br>
 
-**Result should then look something like this:**<br>
+**The result should then look something like this:**<br>
 
 <img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/pictures/electronics01.jpg" width=40% alt="image-electronics">&nbsp;&nbsp;&nbsp;<img src="https://github.com/MoritzLerch/pv_display/blob/master/assets/pictures/electronics02.jpg" width=40% alt="image-electronics">
 
